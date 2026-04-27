@@ -23,10 +23,8 @@ Triển khai hạ tầng Cloud AI hoàn chỉnh trên **AWS** và **GCP** bằng
 │   └── user_data.sh            # Script khởi động trên Compute Engine
 │
 ├── benchmark.py                # XGBoost benchmark trên creditcard.csv
-├── README_aws.md               # Hướng dẫn gốc — AWS
-├── README_gcp.md               # Hướng dẫn gốc — GCP
-├── README_aws_updated.md       # Hướng dẫn thực tế — AWS (có ghi lỗi & fix)
-├── README_gcp_updated.md       # Hướng dẫn thực tế — GCP (có ghi lỗi & fix)
+├── README_aws.md               # Hướng dẫn AWS (gốc + thực tế, có ghi lỗi & fix)
+├── README_gcp.md               # Hướng dẫn GCP (gốc + thực tế, có ghi lỗi & fix)
 ├── .env.example                # Template biến môi trường
 └── .gitignore
 ```
@@ -173,8 +171,8 @@ terraform destroy
 ## Lỗi thường gặp
 
 Xem chi tiết trong:
-- [README_aws_updated.md](README_aws_updated.md) — AWS errors & fixes
-- [README_gcp_updated.md](README_gcp_updated.md) — GCP errors & fixes
+- [README_aws.md](README_aws.md) — AWS errors & fixes
+- [README_gcp.md](README_gcp.md) — GCP errors & fixes
 
 ---
 
