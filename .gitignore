@@ -1,0 +1,27 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# SSH Keys
+terraform/lab-key
+terraform/lab-key.pub
+
+# GCP Service Account Keys
+*.json
+!.env.example
+
+# Environment Variables
+.env
+.env.local
